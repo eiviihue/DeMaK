@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="tutorial_how_1">
+        <item>Face the front camera</item>
+        <item>Slowly close your right eye</item>
+        <item>Hold for 1–2 seconds</item>
+        <item>Open your eye to stop</item>
+    </string-array>
+    <string-array name="tutorial_tips_1">
+        <item>Don\'t squint — just close the right eye</item>
+        <item>Keep your left eye open</item>
+    </string-array>
+
+    <string-array name="tutorial_how_2">
+        <item>Face the front camera</item>
+        <item>Slowly close your left eye</item>
+        <item>Hold for 1–2 seconds</item>
+        <item>Open your eye to stop</item>
+    </string-array>
+    <string-array name="tutorial_tips_2">
+        <item>Close gently</item>
+        <item>Keep your right eye open</item>
+    </string-array>
+
+    <string-array name="tutorial_how_3">
+        <item>Face straight ahead</item>
+        <item>Turn your head right ±45°</item>
+        <item>Hold for 1 second</item>
+        <item>Return your head to center</item>
+    </string-array>
+    <string-array name="tutorial_tips_3">
+        <item>Move smoothly, don\'t rush</item>
+    </string-array>
+
+    <string-array name="tutorial_how_4">
+        <item>Face straight ahead</item>
+        <item>Turn your head left ±45°</item>
+        <item>Hold for 1 second</item>
+        <item>Return your head to center</item>
+    </string-array>
+    <string-array name="tutorial_tips_4">
+        <item>Move smoothly</item>
+    </string-array>
+
+    <string-array name="tutorial_how_5">
+        <item>Move the cursor onto the target button</item>
+        <item>Close BOTH eyes together</item>
+        <item>Hold them closed for 2 seconds</item>
+        <item>Open your eyes; the click fires</item>
+    </string-array>
+    <string-array name="tutorial_tips_5">
+        <item>Hold the full 2 seconds, not just a blink</item>
+    </string-array>
+
+    <string-array name="tutorial_how_6">
+        <item>Keep your head upright</item>
+        <item>Tilt your head right (toward your shoulder)</item>
+        <item>About 30–45°</item>
+        <item>Hold for 1 second then return</item>
+    </string-array>
+    <string-array name="tutorial_tips_6">
+        <item>Tilt your head, don\'t turn it</item>
+    </string-array>
+
+    <string-array name="tutorial_how_7">
+        <item>Keep your head upright</item>
+        <item>Tilt your head left (toward your shoulder)</item>
+        <item>About 30–45°</item>
+        <item>Hold for 1 second then return</item>
+    </string-array>
+    <string-array name="tutorial_tips_7">
+        <item>Tilt your head, don\'t turn it</item>
+    </string-array>
+</resources>

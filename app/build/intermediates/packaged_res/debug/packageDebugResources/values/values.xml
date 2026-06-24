@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="tutorial_how_1">
+        <item>Hadapkan wajah ke kamera depan</item>
+        <item>Tutup mata kanan perlahan</item>
+        <item>Tahan selama 1–2 detik</item>
+        <item>Buka mata untuk berhenti</item>
+    </string-array>
+    <string-array name="tutorial_how_2">
+        <item>Hadapkan wajah ke kamera depan</item>
+        <item>Tutup mata kiri perlahan</item>
+        <item>Tahan selama 1–2 detik</item>
+        <item>Buka mata untuk berhenti</item>
+    </string-array>
+    <string-array name="tutorial_how_3">
+        <item>Hadap lurus ke depan</item>
+        <item>Tolehkan kepala ke kanan ±45°</item>
+        <item>Tahan selama 1 detik</item>
+        <item>Kembalikan kepala ke tengah</item>
+    </string-array>
+    <string-array name="tutorial_how_4">
+        <item>Hadap lurus ke depan</item>
+        <item>Tolehkan kepala ke kiri ±45°</item>
+        <item>Tahan selama 1 detik</item>
+        <item>Kembalikan kepala ke tengah</item>
+    </string-array>
+    <string-array name="tutorial_how_5">
+        <item>Arahkan kursor ke tombol yang dituju</item>
+        <item>Tutup KEDUA mata bersamaan</item>
+        <item>Tahan tertutup selama 2 detik</item>
+        <item>Buka mata; klik akan terpicu</item>
+    </string-array>
+    <string-array name="tutorial_how_6">
+        <item>Posisikan kepala tegak</item>
+        <item>Miringkan kepala ke kanan (ke arah bahu)</item>
+        <item>Sudut sekitar 30–45°</item>
+        <item>Tahan selama 1 detik lalu kembali</item>
+    </string-array>
+    <string-array name="tutorial_how_7">
+        <item>Posisikan kepala tegak</item>
+        <item>Miringkan kepala ke kiri (ke arah bahu)</item>
+        <item>Sudut sekitar 30–45°</item>
+        <item>Tahan selama 1 detik lalu kembali</item>
+    </string-array>
+    <string-array name="tutorial_tips_1">
+        <item>Jangan menyipit, cukup tutup mata kanan</item>
+        <item>Mata kiri tetap terbuka</item>
+    </string-array>
+    <string-array name="tutorial_tips_2">
+        <item>Tutup dengan lembut</item>
+        <item>Mata kanan tetap terbuka</item>
+    </string-array>
+    <string-array name="tutorial_tips_3">
+        <item>Gerakkan dengan halus, jangan terburu-buru</item>
+    </string-array>
+    <string-array name="tutorial_tips_4">
+        <item>Gerakkan dengan halus</item>
+    </string-array>
+    <string-array name="tutorial_tips_5">
+        <item>Tahan penuh 2 detik, jangan hanya berkedip</item>
+    </string-array>
+    <string-array name="tutorial_tips_6">
+        <item>Miringkan kepala, bukan menoleh</item>
+    </string-array>
+    <string-array name="tutorial_tips_7">
+        <item>Miringkan kepala, bukan menoleh</item>
+    </string-array>
+    <color name="demak_black">#1C1C1C</color>
+    <color name="demak_blue">#4FC3F7</color>
+    <color name="demak_blue_dark">#039BE5</color>
+    <color name="demak_red">#EF4444</color>
+    <color name="demak_white">#FFFFFF</color>
+    <color name="demak_yellow">#FFC107</color>
+    <string name="accessibility_service_description">DeMaK menggunakan layanan aksesibilitas untuk menjalankan perintah sentuh, gulir, geser, dan zoom berdasarkan gerakan mata dan kepala Anda.</string>
+    <string name="accessibility_service_label">DeMaK Kontrol Gerakan</string>
+    <string name="add_app">Tambah Aplikasi</string>
+    <string name="app_name">DeMaK</string>
+    <string name="app_subtitle">Deteksi Mata dan Kepala</string>
+    <string name="calibration_capture">Tangkap</string>
+    <string name="calibration_capturing">Memproses… tahan posisi</string>
+    <string name="calibration_center">Tatap bagian TENGAH layar (bukan kamera)</string>
+    <string name="calibration_error">Wajah tidak terdeteksi. Coba lagi.</string>
+    <string name="calibration_horizontal">Lihat ke bagian KIRI lalu KANAN layar</string>
+    <string name="calibration_retry">Coba Lagi</string>
+    <string name="calibration_step_format">Langkah %1$d dari 3</string>
+    <string name="calibration_success">Langkah berhasil!</string>
+    <string name="calibration_title">Kalibrasi Kontrol Mata</string>
+    <string name="calibration_vertical">Lihat ke bagian ATAS lalu BAWAH layar</string>
+    <string name="change">Ubah</string>
+    <string name="cursor_overlay_channel">Pelacakan Kursor DeMaK</string>
+    <string name="cursor_overlay_running">Pelacakan mata aktif</string>
+    <string name="done">Selesai</string>
+    <string name="emergency_contact_subtitle">Pilih kontak darurat untuk fitur SOS</string>
+    <string name="emergency_contact_title">Kontak Darurat</string>
+    <string name="enable_keyboard">Aktifkan Keyboard</string>
+    <string name="enable_permissions">Aktifkan Izin Akses</string>
+    <string name="gesture_confirm">Konfirmasi tombol</string>
+    <string name="gesture_confirm_desc">Tutup kedua mata selama 2 detik</string>
+    <string name="gesture_input_text">Input Text</string>
+    <string name="gesture_input_text_desc">Arahkan pandangan pada tombol</string>
+    <string name="gesture_next">Pindah ke layar berikutnya</string>
+    <string name="gesture_next_desc">Menoleh kepala ke kanan</string>
+    <string name="gesture_prev">Pindah ke layar sebelumnya</string>
+    <string name="gesture_prev_desc">Menoleh kepala ke kiri</string>
+    <string name="gesture_scroll_down">Scroll Down</string>
+    <string name="gesture_scroll_down_desc">Tutup mata kiri</string>
+    <string name="gesture_scroll_up">Scroll Up</string>
+    <string name="gesture_scroll_up_desc">Tutup mata kanan</string>
+    <string name="gesture_voice">Voice to Text</string>
+    <string name="gesture_voice_desc">Klik tombol \'mic\' sebelum mulai bicara</string>
+    <string name="gesture_zoom_in">Zoom In</string>
+    <string name="gesture_zoom_in_desc">Miringkan kepala ke kanan</string>
+    <string name="gesture_zoom_out">Zoom Out</string>
+    <string name="gesture_zoom_out_desc">Miringkan kepala ke kiri</string>
+    <string name="ime_label">DeMaK Keyboard</string>
+    <string name="lock_admin_explanation">Aktifkan agar DeMaK dapat mengunci layar melalui menu melayang.</string>
+    <string name="lock_screen">Kunci Layar</string>
+    <string name="menu_calibration">Kalibrasi</string>
+    <string name="menu_emergency_contact">Kontak Darurat</string>
+    <string name="menu_floating_menu">Floating Menu</string>
+    <string name="menu_gesture_list">Daftar Gerakan</string>
+    <string name="menu_settings">Pengaturan</string>
+    <string name="nav_home">Beranda</string>
+    <string name="next">Selanjutnya</string>
+    <string name="notification">Notifikasi</string>
+    <string name="pause">Jeda</string>
+    <string name="permission_accessibility">Izin aksesibilitas</string>
+    <string name="permission_camera">Izin untuk menggunakan kamera</string>
+    <string name="permission_overlay">Izin tampil di atas aplikasi lain</string>
+    <string name="permissions_subtitle">Berikan izin yang diperlukan agar fitur eye tracking dan navigasi gesture dapat berjalan dengan optimal.</string>
+    <string name="previous">Sebelumnya</string>
+    <string name="save">Simpan</string>
+    <string name="search">Cari</string>
+    <string name="select_keyboard">Pilih Keyboard</string>
+    <string name="setting_blink_duration">Durasi Kedipan Mata</string>
+    <string name="setting_blink_duration_desc">Mengatur lama kedipan mata untuk mentrigger perintah</string>
+    <string name="setting_cursor_sensitivity">Sensitivitas Kursor</string>
+    <string name="setting_cursor_sensitivity_desc">Menyesuaikan respons mata</string>
+    <string name="setting_cursor_size">Ukuran Kursor</string>
+    <string name="setting_cursor_size_desc">Menyesuaikan ukuran kursor</string>
+    <string name="setting_cursor_speed">Kecepatan Kursor</string>
+    <string name="setting_cursor_speed_desc">Mengatur cepat lambat kursor</string>
+    <string name="setting_keyboard">Keyboard DeMaK</string>
+    <string name="setting_keyboard_desc">Aktifkan lalu pilih keyboard DeMaK agar bisa mengetik dengan tatapan mata di semua aplikasi</string>
+    <string name="setting_language">Bahasa</string>
+    <string name="skip">Lewati</string>
+    <string name="sos">SOS</string>
+    <string name="start_tutorial">Mulai Tutorial</string>
+    <string name="try_now">Coba Sekarang</string>
+    <string name="tutorial_done_title">Selesai</string>
+    <string name="tutorial_how_to">Cara Melakukan</string>
+    <string name="tutorial_keyboard_subtitle">Arahkan pandangan pada tombol selama beberapa detik untuk memilih huruf</string>
+    <string name="tutorial_keyboard_title">Input Text</string>
+    <string name="tutorial_langkah1_subtitle">Kursor akan mengikuti gerak pupil mata Anda</string>
+    <string name="tutorial_langkah1_title">Langkah 1</string>
+    <string name="tutorial_langkah2_subtitle">Tutup mata kanan untuk gulir ke atas, mata kiri untuk gulir ke bawah</string>
+    <string name="tutorial_langkah2_title">Langkah 2</string>
+    <string name="tutorial_overview_subtitle">Gunakan gestur berikut untuk mengontrol ponsel tanpa sentuhan</string>
+    <string name="tutorial_overview_title">Tutorial Gestur</string>
+    <string name="tutorial_practice_sample">Latih gerakan menggulir di sini. Tutup mata kanan untuk menggulir ke atas dan mata kiri untuk menggulir ke bawah. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus volutpat, urna sit amet aliquam dictum.</string>
+    <string name="tutorial_step_format">Langkah %1$d dari %2$d</string>
+    <string name="tutorial_tips">Tips Penting</string>
+    <string name="tutorial_voice_subtitle">Klik tombol \'mic\' sebelum mulai bicara</string>
+    <string name="tutorial_voice_title">Voice to Text</string>
+    <string name="volume_down">Volume Turun</string>
+    <string name="volume_up">Volume Naik</string>
+    <string name="welcome">Selamat Datang!</string>
+    <style name="Theme.DeMaK" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/demak_blue</item>
+        <item name="android:statusBarColor">@color/demak_blue</item>
+    </style>
+</resources>

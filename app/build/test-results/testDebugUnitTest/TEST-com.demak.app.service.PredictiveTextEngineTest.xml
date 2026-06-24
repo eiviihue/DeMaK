@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.demak.app.service.PredictiveTextEngineTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-06-23T16:10:20" hostname="DESKTOP-B0JFJKR" time="0.058">
+  <properties/>
+  <testcase name="suggests english word by prefix" classname="com.demak.app.service.PredictiveTextEngineTest" time="0.052"/>
+  <testcase name="blank prefix yields nothing" classname="com.demak.app.service.PredictiveTextEngineTest" time="0.0"/>
+  <testcase name="exact word is not suggested back" classname="com.demak.app.service.PredictiveTextEngineTest" time="0.001"/>
+  <testcase name="suggests indonesian word by prefix" classname="com.demak.app.service.PredictiveTextEngineTest" time="0.001"/>
+  <testcase name="respects suggestion limit" classname="com.demak.app.service.PredictiveTextEngineTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

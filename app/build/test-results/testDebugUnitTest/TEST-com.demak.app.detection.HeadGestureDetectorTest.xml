@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.demak.app.detection.HeadGestureDetectorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-06-23T16:10:20" hostname="DESKTOP-B0JFJKR" time="0.003">
+  <properties/>
+  <testcase name="held right turn fires swipe next" classname="com.demak.app.detection.HeadGestureDetectorTest" time="0.001"/>
+  <testcase name="brief turn that does not meet hold does not fire" classname="com.demak.app.detection.HeadGestureDetectorTest" time="0.0"/>
+  <testcase name="held left turn fires swipe previous" classname="com.demak.app.detection.HeadGestureDetectorTest" time="0.001"/>
+  <testcase name="within deadzone produces nothing" classname="com.demak.app.detection.HeadGestureDetectorTest" time="0.0"/>
+  <testcase name="right tilt fires zoom in" classname="com.demak.app.detection.HeadGestureDetectorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

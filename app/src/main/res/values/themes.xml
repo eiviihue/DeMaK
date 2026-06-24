@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme used by the manifest. Compose drives the actual UI styling,
+         so this only needs to be a no-action-bar surface theme. -->
+    <style name="Theme.DeMaK" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/demak_blue</item>
+        <item name="android:statusBarColor">@color/demak_blue</item>
+    </style>
+</resources>

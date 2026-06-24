@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="tutorial_how_1">
+        <item>Hadapkan wajah ke kamera depan</item>
+        <item>Tutup mata kanan perlahan</item>
+        <item>Tahan selama 1–2 detik</item>
+        <item>Buka mata untuk berhenti</item>
+    </string-array>
+    <string-array name="tutorial_tips_1">
+        <item>Jangan menyipit, cukup tutup mata kanan</item>
+        <item>Mata kiri tetap terbuka</item>
+    </string-array>
+
+    <string-array name="tutorial_how_2">
+        <item>Hadapkan wajah ke kamera depan</item>
+        <item>Tutup mata kiri perlahan</item>
+        <item>Tahan selama 1–2 detik</item>
+        <item>Buka mata untuk berhenti</item>
+    </string-array>
+    <string-array name="tutorial_tips_2">
+        <item>Tutup dengan lembut</item>
+        <item>Mata kanan tetap terbuka</item>
+    </string-array>
+
+    <string-array name="tutorial_how_3">
+        <item>Hadap lurus ke depan</item>
+        <item>Tolehkan kepala ke kanan ±45°</item>
+        <item>Tahan selama 1 detik</item>
+        <item>Kembalikan kepala ke tengah</item>
+    </string-array>
+    <string-array name="tutorial_tips_3">
+        <item>Gerakkan dengan halus, jangan terburu-buru</item>
+    </string-array>
+
+    <string-array name="tutorial_how_4">
+        <item>Hadap lurus ke depan</item>
+        <item>Tolehkan kepala ke kiri ±45°</item>
+        <item>Tahan selama 1 detik</item>
+        <item>Kembalikan kepala ke tengah</item>
+    </string-array>
+    <string-array name="tutorial_tips_4">
+        <item>Gerakkan dengan halus</item>
+    </string-array>
+
+    <string-array name="tutorial_how_5">
+        <item>Arahkan kursor ke tombol yang dituju</item>
+        <item>Tutup KEDUA mata bersamaan</item>
+        <item>Tahan tertutup selama 2 detik</item>
+        <item>Buka mata; klik akan terpicu</item>
+    </string-array>
+    <string-array name="tutorial_tips_5">
+        <item>Tahan penuh 2 detik, jangan hanya berkedip</item>
+    </string-array>
+
+    <string-array name="tutorial_how_6">
+        <item>Posisikan kepala tegak</item>
+        <item>Miringkan kepala ke kanan (ke arah bahu)</item>
+        <item>Sudut sekitar 30–45°</item>
+        <item>Tahan selama 1 detik lalu kembali</item>
+    </string-array>
+    <string-array name="tutorial_tips_6">
+        <item>Miringkan kepala, bukan menoleh</item>
+    </string-array>
+
+    <string-array name="tutorial_how_7">
+        <item>Posisikan kepala tegak</item>
+        <item>Miringkan kepala ke kiri (ke arah bahu)</item>
+        <item>Sudut sekitar 30–45°</item>
+        <item>Tahan selama 1 detik lalu kembali</item>
+    </string-array>
+    <string-array name="tutorial_tips_7">
+        <item>Miringkan kepala, bukan menoleh</item>
+    </string-array>
+</resources>

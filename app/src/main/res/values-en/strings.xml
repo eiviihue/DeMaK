@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App / system -->
+    <string name="app_name">DeMaK</string>
+    <string name="app_subtitle">Eye and Head Detection</string>
+    <string name="accessibility_service_label">DeMaK Motion Control</string>
+    <string name="ime_label">DeMaK Keyboard</string>
+    <string name="accessibility_service_description">DeMaK uses the accessibility service to perform tap, scroll, swipe, and zoom actions based on your eye and head movements.</string>
+    <string name="cursor_overlay_channel">DeMaK Cursor Tracking</string>
+    <string name="cursor_overlay_running">Eye tracking active</string>
+
+    <!-- Common actions -->
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="skip">Skip</string>
+    <string name="done">Done</string>
+    <string name="save">Save</string>
+    <string name="change">Change</string>
+    <string name="try_now">Try Now</string>
+    <string name="start_tutorial">Start Tutorial</string>
+    <string name="search">Search</string>
+
+    <!-- Landing -->
+    <string name="welcome">Welcome!</string>
+
+    <!-- Prerequisites -->
+    <string name="enable_permissions">Enable Permissions</string>
+    <string name="permissions_subtitle">Grant the required permissions so eye tracking and gesture navigation can run optimally.</string>
+    <string name="permission_overlay">Display over other apps</string>
+    <string name="permission_camera">Camera permission</string>
+    <string name="permission_accessibility">Accessibility permission</string>
+
+    <!-- Dashboard -->
+    <string name="menu_gesture_list">Gesture List</string>
+    <string name="menu_calibration">Calibration</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_floating_menu">Floating Menu</string>
+    <string name="menu_emergency_contact">Emergency Contact</string>
+    <string name="nav_home">Home</string>
+
+    <!-- Gestures -->
+    <string name="gesture_scroll_up">Scroll Up</string>
+    <string name="gesture_scroll_up_desc">Close right eye</string>
+    <string name="gesture_scroll_down">Scroll Down</string>
+    <string name="gesture_scroll_down_desc">Close left eye</string>
+    <string name="gesture_next">Go to next screen</string>
+    <string name="gesture_next_desc">Turn head right</string>
+    <string name="gesture_prev">Go to previous screen</string>
+    <string name="gesture_prev_desc">Turn head left</string>
+    <string name="gesture_confirm">Confirm button</string>
+    <string name="gesture_confirm_desc">Close both eyes for 2 seconds</string>
+    <string name="gesture_zoom_in">Zoom In</string>
+    <string name="gesture_zoom_in_desc">Tilt head right</string>
+    <string name="gesture_zoom_out">Zoom Out</string>
+    <string name="gesture_zoom_out_desc">Tilt head left</string>
+    <string name="gesture_input_text">Input Text</string>
+    <string name="gesture_input_text_desc">Gaze at the key</string>
+    <string name="gesture_voice">Voice to Text</string>
+    <string name="gesture_voice_desc">Tap the \'mic\' button before speaking</string>
+
+    <!-- Settings -->
+    <string name="setting_cursor_speed">Cursor Speed</string>
+    <string name="setting_cursor_speed_desc">Adjusts how fast the cursor moves</string>
+    <string name="setting_cursor_sensitivity">Cursor Sensitivity</string>
+    <string name="setting_cursor_sensitivity_desc">Adjusts eye responsiveness</string>
+    <string name="setting_cursor_size">Cursor Size</string>
+    <string name="setting_cursor_size_desc">Adjusts the cursor size</string>
+    <string name="setting_blink_duration">Blink Duration</string>
+    <string name="setting_blink_duration_desc">Sets how long to hold a blink to trigger a command</string>
+    <string name="setting_language">Language</string>
+    <string name="setting_keyboard">DeMaK Keyboard</string>
+    <string name="setting_keyboard_desc">Enable then select the DeMaK keyboard to type by gaze in any app</string>
+    <string name="enable_keyboard">Enable Keyboard</string>
+    <string name="select_keyboard">Select Keyboard</string>
+
+    <!-- Calibration -->
+    <string name="calibration_title">Eye Control Calibration</string>
+    <string name="calibration_capturing">Capturing… hold still</string>
+    <string name="calibration_success">Step captured!</string>
+    <string name="calibration_error">Face not detected. Try again.</string>
+    <string name="calibration_capture">Capture</string>
+    <string name="calibration_retry">Try Again</string>
+    <string name="calibration_step_format">Step %1$d of 3</string>
+    <string name="calibration_center">Look at the CENTER of the screen (not the camera)</string>
+    <string name="calibration_vertical">Look at the TOP then the BOTTOM of the screen</string>
+    <string name="calibration_horizontal">Look at the LEFT then the RIGHT of the screen</string>
+
+    <!-- Floating menu -->
+    <string name="volume_up">Volume Up</string>
+    <string name="volume_down">Volume Down</string>
+    <string name="notification">Notifications</string>
+    <string name="sos">SOS</string>
+    <string name="pause">Pause</string>
+    <string name="lock_screen">Lock Screen</string>
+    <string name="lock_admin_explanation">Enable so DeMaK can lock the screen from the floating menu.</string>
+    <string name="add_app">Add Application</string>
+
+    <!-- Emergency contact -->
+    <string name="emergency_contact_title">Emergency Contact</string>
+    <string name="emergency_contact_subtitle">Choose an emergency contact for the SOS feature</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_overview_title">Gesture Tutorial</string>
+    <string name="tutorial_overview_subtitle">Use these gestures to control your phone without touching it</string>
+    <string name="tutorial_step_format">Step %1$d of %2$d</string>
+    <string name="tutorial_how_to">How to do it</string>
+    <string name="tutorial_tips">Important Tips</string>
+    <string name="tutorial_langkah1_title">Step 1</string>
+    <string name="tutorial_langkah1_subtitle">The cursor follows your pupil movement</string>
+    <string name="tutorial_langkah2_title">Step 2</string>
+    <string name="tutorial_langkah2_subtitle">Close your right eye to scroll up, left eye to scroll down</string>
+    <string name="tutorial_keyboard_title">Input Text</string>
+    <string name="tutorial_keyboard_subtitle">Gaze at a key for a few seconds to select the letter</string>
+    <string name="tutorial_voice_title">Voice to Text</string>
+    <string name="tutorial_voice_subtitle">Tap the \'mic\' button before you start speaking</string>
+    <string name="tutorial_done_title">Done</string>
+    <string name="tutorial_practice_sample">Practice scrolling here. Close your right eye to scroll up and your left eye to scroll down. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus volutpat, urna sit amet aliquam dictum.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="demak_blue">#4FC3F7</color>
+    <color name="demak_blue_dark">#039BE5</color>
+    <color name="demak_yellow">#FFC107</color>
+    <color name="demak_white">#FFFFFF</color>
+    <color name="demak_black">#1C1C1C</color>
+    <color name="demak_red">#EF4444</color>
+</resources>

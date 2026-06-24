@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.demak.app.detection.BlinkDetectorTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-06-23T16:10:20" hostname="DESKTOP-B0JFJKR" time="0.036">
+  <properties/>
+  <testcase name="scroll keeps repeating while eye stays closed" classname="com.demak.app.detection.BlinkDetectorTest" time="0.031"/>
+  <testcase name="both eyes open produces no gesture" classname="com.demak.app.detection.BlinkDetectorTest" time="0.0"/>
+  <testcase name="holding both eyes closed fires confirm click" classname="com.demak.app.detection.BlinkDetectorTest" time="0.0"/>
+  <testcase name="holding right eye starts scroll up after hold time" classname="com.demak.app.detection.BlinkDetectorTest" time="0.0"/>
+  <testcase name="opening eye stops scrolling" classname="com.demak.app.detection.BlinkDetectorTest" time="0.001"/>
+  <testcase name="holding left eye starts scroll down after hold time" classname="com.demak.app.detection.BlinkDetectorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
